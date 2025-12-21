@@ -7,6 +7,7 @@ const WaitingList = () => {
     const [email, setEmail] = useState('');
     const [role, setRole] = useState('farmer');
     const [status, setStatus] = useState('idle'); // idle, loading, success, error
+    const [errorMessage, setErrorMessage] = useState('');
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -25,6 +26,7 @@ const WaitingList = () => {
         } catch (error) {
             console.error("Error adding to waiting list: ", error);
             setStatus('error');
+            setErrorMessage(error.message);
         }
     };
 
@@ -34,7 +36,13 @@ const WaitingList = () => {
                 <div className="success-icon">🎉</div>
                 <h3>You're on the list!</h3>
                 <p>Thanks for joining the ShareShed revolution. We'll be in touch soon.</p>
-                <button className="btn btn-outline btn-sm" onClick={() => setStatus('idle')}>Add another email</button>
+                <button
+                    className="btn"
+                    style={{ backgroundColor: 'white', color: 'var(--color-primary)', fontWeight: 'bold' }}
+                    onClick={() => setStatus('idle')}
+                >
+                    Add another email
+                </button>
             </div>
         );
     }
@@ -79,7 +87,12 @@ const WaitingList = () => {
                     {status === 'loading' ? 'Joining...' : 'Join Waitlist'}
                 </button>
 
-                {status === 'error' && <p className="error-msg">Something went wrong. Please try again.</p>}
+                {status === 'error' && (
+                    <div className="error-msg" style={{ marginTop: '1rem', color: '#ff6b6b', fontSize: '0.875rem', textAlign: 'center' }}>
+                        <p>Something went wrong.</p>
+                        <p style={{ fontSize: '0.75rem', opacity: 0.8 }}>Error: {errorMessage || "Unknown error"}</p>
+                    </div>
+                )}
             </form>
         </div>
     );
