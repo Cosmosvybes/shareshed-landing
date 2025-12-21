@@ -1,66 +1,63 @@
-# ShareShed 
-### Empowering Farmers, One Rental at a Time.
+# ShareShed 🚜
+### Empowering Agriculture, One Connection at a Time.
 
-**ShareShed** is a revolutionary peer-to-peer equipment rental marketplace designed specifically for the agricultural sector. It bridges the gap between equipment owners with idle assets and farmers who need affordable access to machinery, fostering a collaborative and efficient agricultural ecosystem.
+**ShareShed** is Nigeria's premier "Offline-First" marketplace for agricultural resources. It connects farmers needing equipment with owners, and seed suppliers with buyers, solving the critical problems of access, monetization, and trust in the agricultural ecosystem.
 
----
-
-## Problem Statement
-
-In the agricultural landscape, particularly in developing regions:
-*   **High Capital Costs:** Smallholder farmers cannot afford to purchase heavy machinery like tractors, ploughs, or harvesters, limiting their productivity and scale.
-*   **Idle Assets:** Equipment owners often have expensive machinery sitting idle for long periods between seasons, generating no return on investment.
-*   **Trust Deficit:** Traditional rental arrangements are informal, risky, and lack verified identity checks or secure payment channels.
-
-##  The ShareShed Solution
-
-ShareShed creates a secure, transparent, and efficient marketplace that solves these issues:
-*   **Access Over Ownership:** Farmers can rent necessary equipment for a fraction of the purchase cost, enabling mechanization and higher yields.
-*   **Asset Monetization:** Owners can list their idle equipment and earn reliable income, turning depreciating assets into revenue streams.
-*   **Trust & Security:** Built-in identity verification (KYC), secure payments via Paystack, and a robust booking system ensure safety for both parties.
+> **"Uber for Tractors, Amazon for Seeds."**
 
 ---
 
-##  Key Features
+##  The ShareShed Experience (Key Features)
 
-###  Authentication & Security
-*   **Secure Sign Up/Login:** Email and password authentication with secure session management.
-*   **Identity Verification (KYC):** Mandatory verification for asset owners. Users upload government-issued IDs (NIN, Passport, Driver's License) which are manually reviewed and approved by Admins.
+### 1.  Security & Onboarding
+*   **Biometric Login:** Sign in instantly using FaceID or Fingerprint (secured via `expo-secure-store`).
+*   **Localized Access:** Use the app in your language. Full support for **English, Hausa, Igbo, Yoruba, French, and Pidgin**.
+*   **Verified Identity:** "Green Tick" verification system. Users submit government IDs (NIN, Voters Card), which are vetted by Admins before trusted transactions can occur.
 
-###  Equipment Marketplace
-*   **Comprehensive Listings:** Browse a wide range of agricultural assets including Tractors, Land, Planters, and heavy machinery.
-*   **Smart Search:** Filter assets by category or location to find exactly what you need.
-*   **Detailed Views:** High-quality images, descriptions, daily rental rates, and owner details for every listing.
+### 2.  Dual Marketplace
+*   **Equipment Rental:** Find nearby tractors, ploughs, and harvesters. Filter by Category and **36 States**.
+*   **Seed & Inputs Store:** A dedicated toggle for "Seed Sales". Buy high-quality inputs (Fertilizer, Seeds) with stock tracking and unit pricing (e.g., ₦5,000/bag).
+*   **Smart Search:** Search by item name, location, or provider.
 
-###  Booking & Management
-*   **Seamless Booking Flow:** Select dates, review costs, and request rentals instantly.
-*   **Owner Dashboard:** Owners can view incoming requests, accept/reject bookings, and manage their fleet availability.
-*   **Booking Status Tracking:** Real-time updates on booking states (Pending, Approved, Paid, Completed).
+### 3. Communication Suite
+*   **Real-Time Chat:** Instant messaging between Renters and Providers.
+*   **Presence System:** Know when a provider is **Online**, or see their **Last Seen** status (critical for areas with poor connectivity).
+*   **Offline-First Notifications:** 
+    *   **Push Notifications:** Instant alerts for new messages and bookings (via Expo/Firebase).
+    *   **Email Fallback:** offline users receive email summaries of missed messages.
+*   **Live Support:** A built-in "Support Channel" connecting every user directly to the Admin team.
 
-###  In-App Communication
-*   **Real-time Chat:** Integrated messaging system allowing Renters and Owners to discuss logistics, ask questions, and negotiate terms directly within the app.
-*   **Notification Badges:** Visual indicators for unread messages to ensure you never miss an inquiry.
+### 4. Secure Payments & Escrow
+*   **Paystack Integration:** Bank-grade payment processing tailored for Nigeria.
+*   **Trust-First Escrow:** 
+    *   Renter pays -> Money is held by ShareShed.
+    *   **Verify Return:** The Provider MUST confirm the equipment is returned safely before funds are released.
+    *   **Auto-Payout:** Earnings are instantly transferred to the Provider's bank account (90% Payout, 10% Commission).
 
-###  Secure Payments
-*   **Paystack Integration:** Direct and secure payment processing for rentals.
-*   **Payout Settings:** Owners can configure their bank details to receive earnings directly.
+### 5. 📊 Provider Power Tools
+*   **Inventory Dashboard:** A "Business in a Box" for owners.
+    *   **Analytics:** Track "Total Earnings", "Utilization Rate".
+    *   **Visual Charts:** See monthly performance trends.
+*   **PDF Reporting:** Generate and share professional financial reports directly from the app.
+*   **Logistics Management:** Toggle "Delivery Available" on listings to offer logistics services.
 
-###  Admin Panel
-*   **Verification Management:** Admins have a dedicated dashboard to review pending user verifications, view ID documents, and Approve or Reject users to maintain platform integrity.
+### 6. Utility Extras
+*   **Agri-Weather:** Localized weather widget showing Temperature, Wind, and Rain forecasts for the farm location.
+*   **Referral System:** Earn **₦500 Wallet Credit** for inviting friends. Seamless "Copy Code" and wallet usage logic.
 
-###  Escrow & Payout System (How it Works)
-ShareShed implements a robust "Hold & Release" escrow model to ensure trust between Renters and Owners.
-1.  **Safety First (Escrow):** When a Renter pays, the funds are held securely in ShareShed's central  balance. The Owner does *not* receive the money immediately.
-2.  **Usage Period:** The rental takes place. The funds remain safe in escrow.
-3.  **Completion & Payout:**
-    *   The Asset Owner clicks **"Verify Return"** in their Dashboard.
-    *   **Automatic Payout:** This triggers an instant transfer to the Owner's verified bank account.
-    *   **Revenue Split:** 90% of the booking fee is sent to the Owner's verified bank account, and ShareShed retains a 10% commission.
+### 7. Admin Superpowers
+*   **User Management:** View all users, ban/suspend bad actors, and approve verification requests.
+*   **Support Inbox:** Centralized dashboard to view and reply to all user support tickets.
 
-###  User Experience
-*   **Dark Mode Support:** Fully responsive dark theme for comfortable usage in low-light environments.
-*   **Modern UI:** A clean, intuitive interface built with React Native and styled for accessibility and ease of use.
+### 8. 🤖 AI Intelligence Suite
+*   **Crop Doctor:** Snap a photo of a sick plant, and our Computer Vision AI (Gemini Vision) diagnoses the disease and recommends a cure.
+*   **Farmy Assistant:** A 24/7 personal chatbot expert.
+    *   **Context Aware:** Remembers your conversation history.
+    *   **Expert Persona:** Specifically trained for Nigerian agriculture (planting seasons, pest control, local tools).
 
 
 
-
+## Technical Highlights
+*   **Offline-First Architecture:** Caches listings and bookings for use in low-network farms.
+*   **Tech Stack:** React Native (Expo), Firebase (Firestore, Auth, Functions), Paystack API.
+*   **Design System:** Modern "Glassmorphism" UI with robust Dark Mode support.

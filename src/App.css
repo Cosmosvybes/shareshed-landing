@@ -1,16 +1,22 @@
 :root {
   /* Color Palette - Premium Agri-Tech Theme */
-  --color-primary: #1a5d1a; /* Deep Forest Green */
-  --color-primary-light: #4caf50; /* Vibrant Green */
-  --color-secondary: #f4a261; /* Earthy Orange Accent */
-  --color-dark: #0f172a; /* Slate Dark */
-  --color-light: #f8fafc; /* Cultured White */
-  --color-text: #334155; /* Slate Gray */
+  --color-primary: #1a5d1a;
+  /* Deep Forest Green */
+  --color-primary-light: #4caf50;
+  /* Vibrant Green */
+  --color-secondary: #f4a261;
+  /* Earthy Orange Accent */
+  --color-dark: #0f172a;
+  /* Slate Dark */
+  --color-light: #f8fafc;
+  /* Cultured White */
+  --color-text: #334155;
+  /* Slate Gray */
   --color-text-light: #94a3b8;
   --glass-bg: rgba(255, 255, 255, 0.1);
   --glass-border: rgba(255, 255, 255, 0.2);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  
+
   --font-main: 'Inter', system-ui, -apple-system, sans-serif;
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -29,7 +35,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: var(--color-dark);
   font-weight: 700;
   line-height: 1.2;
@@ -137,7 +148,8 @@ button {
   /* Ensure image path is correct relative to CSS or handled by bundler */
   background: url('./assets/hero-bg.png') no-repeat center center/cover;
   color: white;
-  margin-top: 60px; /* offset for fixed navbar */
+  margin-top: 60px;
+  /* offset for fixed navbar */
 }
 
 .hero-overlay {
@@ -199,7 +211,8 @@ button {
   position: relative;
   z-index: 10;
   box-shadow: var(--shadow-lg);
-  margin-top: -3rem; /* overlap hero */
+  margin-top: -3rem;
+  /* overlap hero */
   border-radius: 8px;
   max-width: 1000px;
   margin-left: auto;
@@ -236,8 +249,13 @@ button {
   background-color: #f1f5f9;
 }
 
-.text-center { text-align: center; }
-.mb-5 { margin-bottom: 3rem; }
+.text-center {
+  text-align: center;
+}
+
+.mb-5 {
+  margin-bottom: 3rem;
+}
 
 .section-title {
   font-size: 2.5rem;
@@ -262,7 +280,7 @@ button {
   border-radius: 16px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   transition: var(--transition);
-  border: 1px solid rgba(0,0,0,0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .feature-card:hover {
@@ -396,11 +414,181 @@ button {
   font-size: 0.875rem;
 }
 
+/* Waiting List Styles */
+.waiting-list-section {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #0f3d0f 100%);
+  color: white;
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.waiting-list-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.waiting-list-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.waiting-list-content h2 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.waiting-list-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.125rem;
+  max-width: 500px;
+}
+
+.waiting-list-container {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.waiting-list-header h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.waiting-list-header p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: white;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--color-secondary);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.form-group select option {
+  background: var(--color-dark);
+  color: white;
+}
+
+.waiting-list-success {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.waiting-list-success h3 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.waiting-list-success p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1.5rem;
+}
+
+.error-msg {
+  color: #ff6b6b;
+  font-size: 0.875rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Badge for new features */
+.badge-new {
+  background: var(--color-secondary);
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
-  .hero h1 { font-size: 2.5rem; }
-  .features-grid, .stats-grid, .footer-grid { grid-template-columns: 1fr; }
-  .nav-links { display: none; } /* Mobile menu simplified for MVP */
-  .stats-banner { margin-top: 0; border-radius: 0; }
-  .hero { height: auto; padding: 4rem 0; }
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .features-grid,
+  .stats-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  /* Mobile menu simplified for MVP */
+  .stats-banner {
+    margin-top: 0;
+    border-radius: 0;
+  }
+
+  .hero {
+    height: auto;
+    padding: 4rem 0;
+  }
 }
